@@ -1,0 +1,112 @@
+===============================================================================================
+ DAFTAR SOAL UAS (KELOMPOK) - MODEL ROUGH SET PAWLAK 
+===============================================================================================
+1. Hitunglah konsistensi data! Jelaskan maksud dari konsistensi data tersebut!
+2. Hitunglah signifikansi untuk masing-masing atribut!
+3. a)Urutkan atribut berdasarkan signifikansinya secara ascending
+   b)Dengan menggunakan looping poin berdasarkan poin (a)
+     a) Coba hapus atribut
+     b) Hitung konsistensi
+     c) Jika konsistensi tidak berubah,maka hapus permanen
+   c)Apakah atribut yang tersisa
+4. Tampilkan data yang tidak konsisten!
+
+***********************************************************************************************
+
+===============================================================================================
+ JAWABAN SOAL UAS (KELOMPOK) - MODEL ROUGH SET PAWLAK 
+===============================================================================================
+
+[JAWABAN NOMOR 1]
+Nilai Konsistensi Data (Gamma): 1.0000
+Maksud Konsistensi: Rasio antara jumlah objek dalam wilayah positif (data yang tidak konflik)
+terhadap total seluruh objek. Nilai 1.0 berarti seluruh atribut kondisi mampu menentukan
+keputusan secara pasti tanpa adanya ambiguitas klasifikasi.
+
+[JAWABAN NOMOR 2]
+Tabel Signifikansi Atribut:
+╒════╤════════════════════════════════════════════════════════════════════════╤══════════════════════╕
+│    │ Atribut Kondisi                                                        │   Nilai Signifikansi │
+╞════╪════════════════════════════════════════════════════════════════════════╪══════════════════════╡
+│  0 │ Kebersihan dan kenyamanan ruang utama masjid sudah baik saat digunakan │               0      │
+├────┼────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│  1 │ Kipas angin/AC berfungsi dengan baik saat saya berada di Musholla      │               0.0198 │
+├────┼────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│  2 │ Ruang sholat cukup untuk menampung jamaah, termasuk pada waktu ramai   │               0      │
+├────┼────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│  3 │ Kebersihan tempat wudhu sudah memadai                                  │               0      │
+├────┼────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│  4 │ Toilet masjid dalam kondisi bersih dan layak digunakan                 │               0      │
+├────┼────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│  5 │ Sound system (adzan, iqamah, kegiatan) terdengar dengan jelas          │               0      │
+├────┼────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│  6 │ Ketersediaan mukena, sarung, atau sejadah sudah mencukupi              │               0      │
+├────┼────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│  7 │ Rak sandal/sepatu cukup dan tertata dengan baik                        │               0      │
+├────┼────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│  8 │ Musholla mudah diakses dari area kampus                                │               0      │
+├────┼────────────────────────────────────────────────────────────────────────┼──────────────────────┤
+│  9 │ Jalur masuk dan keluar masjid nyaman, bahkan saat ramai                │               0.0297 │
+╘════╧════════════════════════════════════════════════════════════════════════╧══════════════════════╛
+
+[JAWABAN NOMOR 3]
+a) Urutan Atribut Berdasarkan Signifikansi (Ascending):
++------------------------------------------------------------------------+----------------+
+| Atribut                                                                |   Signifikansi |
++========================================================================+================+
+| Kebersihan dan kenyamanan ruang utama masjid sudah baik saat digunakan |         0      |
++------------------------------------------------------------------------+----------------+
+| Ruang sholat cukup untuk menampung jamaah, termasuk pada waktu ramai   |         0      |
++------------------------------------------------------------------------+----------------+
+| Kebersihan tempat wudhu sudah memadai                                  |         0      |
++------------------------------------------------------------------------+----------------+
+| Toilet masjid dalam kondisi bersih dan layak digunakan                 |         0      |
++------------------------------------------------------------------------+----------------+
+| Sound system (adzan, iqamah, kegiatan) terdengar dengan jelas          |         0      |
++------------------------------------------------------------------------+----------------+
+| Ketersediaan mukena, sarung, atau sejadah sudah mencukupi              |         0      |
++------------------------------------------------------------------------+----------------+
+| Rak sandal/sepatu cukup dan tertata dengan baik                        |         0      |
++------------------------------------------------------------------------+----------------+
+| Musholla mudah diakses dari area kampus                                |         0      |
++------------------------------------------------------------------------+----------------+
+| Kipas angin/AC berfungsi dengan baik saat saya berada di Musholla      |         0.0198 |
++------------------------------------------------------------------------+----------------+
+| Jalur masuk dan keluar masjid nyaman, bahkan saat ramai                |         0.0297 |
++------------------------------------------------------------------------+----------------+
+
+b) Proses Looping Berdasarkan Poin (a):
++--------------------------------------------------+-------------------+-------------------------+---------------------+
+| Atribut                                          | a.Hapus Atribut   | b.Hitung Konsistentsi   | c.Hapus Permanen    |
++==================================================+===================+=========================+=====================+
+| Kebersihan dan kenyamanan ruang utama masjid ... | a. Uji Hapus      | b. 1.0                  | c. HAPUS (Redundan) |
++--------------------------------------------------+-------------------+-------------------------+---------------------+
+| Ruang sholat cukup untuk menampung jamaah, te... | a. Uji Hapus      | b. 1.0                  | c. HAPUS (Redundan) |
++--------------------------------------------------+-------------------+-------------------------+---------------------+
+| Kebersihan tempat wudhu sudah memadai...         | a. Uji Hapus      | b. 1.0                  | c. HAPUS (Redundan) |
++--------------------------------------------------+-------------------+-------------------------+---------------------+
+| Toilet masjid dalam kondisi bersih dan layak ... | a. Uji Hapus      | b. 0.9802               | c. TETAP (Penting)  |
++--------------------------------------------------+-------------------+-------------------------+---------------------+
+| Sound system (adzan, iqamah, kegiatan) terden... | a. Uji Hapus      | b. 0.9802               | c. TETAP (Penting)  |
++--------------------------------------------------+-------------------+-------------------------+---------------------+
+| Ketersediaan mukena, sarung, atau sejadah sud... | a. Uji Hapus      | b. 1.0                  | c. HAPUS (Redundan) |
++--------------------------------------------------+-------------------+-------------------------+---------------------+
+| Rak sandal/sepatu cukup dan tertata dengan ba... | a. Uji Hapus      | b. 0.9505               | c. TETAP (Penting)  |
++--------------------------------------------------+-------------------+-------------------------+---------------------+
+| Musholla mudah diakses dari area kampus...       | a. Uji Hapus      | b. 0.9604               | c. TETAP (Penting)  |
++--------------------------------------------------+-------------------+-------------------------+---------------------+
+| Kipas angin/AC berfungsi dengan baik saat say... | a. Uji Hapus      | b. 0.9406               | c. TETAP (Penting)  |
++--------------------------------------------------+-------------------+-------------------------+---------------------+
+| Jalur masuk dan keluar masjid nyaman, bahkan ... | a. Uji Hapus      | b. 0.8515               | c. TETAP (Penting)  |
++--------------------------------------------------+-------------------+-------------------------+---------------------+
+
+c) Atribut yang Tersisa (Reduct Akhir):
+    1. Kipas angin/AC berfungsi dengan baik saat saya berada di Musholla
+    2. Toilet masjid dalam kondisi bersih dan layak digunakan
+    3. Sound system (adzan, iqamah, kegiatan) terdengar dengan jelas
+    4. Rak sandal/sepatu cukup dan tertata dengan baik
+    5. Musholla mudah diakses dari area kampus
+    6. Jalur masuk dan keluar masjid nyaman, bahkan saat ramai
+
+[JAWABAN NOMOR 4]
+Hasil: Berdasarkan program, tidak ditemukan data yang tidak konsisten.
